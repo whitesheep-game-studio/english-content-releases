@@ -10,11 +10,19 @@ WhiteSheep Pocket 앱의 **선택형 영어 학습 자료 배포 전용** 공개
 
 ## 배포 상태
 
-저장소 초기 구성을 완료했습니다. **현재 다운로드 가능한 시험 팩 Release는 없습니다.**
-앱의 다운로드·해시 검증·중단 복구·오프라인 재실행을 확인한 팩부터 공개합니다.
-저장소 생성만으로 다운로드 연결이나 출시 준비가 완료된 것은 아닙니다.
+[english-2026.12.11-r1](https://github.com/whitesheep-game-studio/english-content-releases/releases/tag/english-2026.12.11-r1)에 시험별 4개 팩과 공통 팩을 공개했습니다. **파일 다운로드는 가능하며 앱의 선택 다운로드·캐시 연결은 아직 미완료입니다.**
 
-예정 팩: TOEIC, G-TELP Level 2, TEPS, FLEX 영어. 시험별 manifest에는 버전,
+| 팩 | ZIP 크기 |
+|---|---:|
+| [TOEIC](https://github.com/whitesheep-game-studio/english-content-releases/releases/download/english-2026.12.11-r1/toeic-english-2026.12.11-r1.zip) | 233.8 MiB |
+| [G-TELP Level 2](https://github.com/whitesheep-game-studio/english-content-releases/releases/download/english-2026.12.11-r1/gtelp-english-2026.12.11-r1.zip) | 45.3 MiB |
+| [TEPS](https://github.com/whitesheep-game-studio/english-content-releases/releases/download/english-2026.12.11-r1/teps-english-2026.12.11-r1.zip) | 127.9 MiB |
+| [FLEX English](https://github.com/whitesheep-game-studio/english-content-releases/releases/download/english-2026.12.11-r1/flex-english-2026.12.11-r1.zip) | 86.5 MiB |
+| [Shared vocabulary and lessons](https://github.com/whitesheep-game-studio/english-content-releases/releases/download/english-2026.12.11-r1/common-english-2026.12.11-r1.zip) | 0.1 MiB |
+
+내부 파일 전체의 원본 SHA-256·CRC와 GitHub 업로드 파일의 서버 SHA-256을 검증했고, 인증정보 없이 공개 다운로드 URL이 응답하는지 확인했습니다. ZIP Deflate 압축이며 WAV 코덱 변환은 하지 않았습니다. 앱 실기기·오프라인 설치 검증과 스토어 출시는 별도입니다.
+
+배포 팩: TOEIC, G-TELP Level 2, TEPS, FLEX 영어. 시험별 manifest에는 버전,
 실제 크기, SHA-256, 필요한 파일과 원본 데이터 버전을 기록합니다. 기존 콘텐츠
 ID와 사용자 학습 기록 키를 유지하고, 배포된 버전 파일을 덮어쓰지 않습니다.
 
